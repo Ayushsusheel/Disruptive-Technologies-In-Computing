@@ -8,7 +8,7 @@ Topics Disscussed
  ## Why only 0 & 1 only ? instead of 0-9
  ## What is Traditional ML
  ## What is ML
- ## Types of ML - Supervised, Unsupervised, Semi-Supervised, Reinforcement Learning
+ ## Types of ML - Supervised, Unsupervised, Semi-Supervised, Reinforcement Learning 
  
  
  

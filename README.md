@@ -11,7 +11,7 @@ Topics Disscussed
  ## Types of ML - Supervised, Unsupervised, Semi-Supervised, Reinforcement Learning 
  
  
-  
+   
   
   
  

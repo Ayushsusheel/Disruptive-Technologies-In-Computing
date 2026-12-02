@@ -9,7 +9,7 @@ Topics Disscussed
  ## What is Traditional ML
  ## What is ML
  ## Types of ML - Supervised, Unsupervised, Semi-Supervised, Reinforcement Learning 
- 
+  
  
     
   
